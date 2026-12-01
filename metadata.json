@@ -1,0 +1,6 @@
+{
+  "name": "UMDREHEN 100",
+  "description": "2〜8人で遊べるカードめくり対戦ゲーム「UMDREHEN 100」（地雷カードモード・キャッシュバック・サドンデス対応）",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
